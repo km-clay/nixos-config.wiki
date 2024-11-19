@@ -142,7 +142,7 @@ included in my nixpkgs overlay as custom packages, and these packages are declar
   - *Description*:
     - Keeps mounts in a stack and allows you to easily mount and then unmount volumes in the same order that they were mounted. Useful for quickly setting up and tearing down chroot environments.
   - *Usage*:
-    - `mntstack push </device/path> </mount/point/path>` -Push an entry into the stack
+    - `mntstack push </device/path> </mount/point/path>` -Mount the device and push an entry into the stack
     - `mntstack push --bind </directory/path> </mount/point/path>` -Use bind to mount directories
     - `mntstack pop` -Unmounts and removes the most recently mounted volume
     - `mntstack pop -c #` -Pops a given number of mounts
