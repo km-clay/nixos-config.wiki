@@ -20,7 +20,7 @@ included in my nixpkgs overlay as custom packages, and these packages are declar
 
 - **invoke**
   - *Description*:
-    - Leverages `nix run` to run any command once. Works with arguments.
+    - Leverages `nix run` to run any command once, including commands that are not installed. Works with arguments.
   - *Usage*:
     - `invoke <command>`
   - **Example**:
